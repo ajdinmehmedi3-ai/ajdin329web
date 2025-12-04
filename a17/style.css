@@ -1,0 +1,48 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+}
+p{
+    font-size: 50px;
+}
+@media screen and (max-width:1023px){
+    div{
+        background-color: pink;
+    }
+    p{
+        font-size: 30px;
+    }
+    
+}
+.main{
+    width: 100%;
+    display: flex;
+}
+.box1 .box2{
+    width: 50%;
+    height: 300px;
+    background-color: aqua;
+}
+.box2{
+    background-color: brown;
+}
+@media screen and (max-width:767px) {
+    div{
+        background-color: blue;
+    }
+    p{
+        font-size: 50px;
+    }
+    main{
+        flex-direction: column-reverse;
+    }
+}
+
+/* 0px deri 767 isht e kaltert
+767 deri 1023 isht pink
+1023 + isht e kuqe */
+img{
+    width: 250;
+    height: auto;
+}

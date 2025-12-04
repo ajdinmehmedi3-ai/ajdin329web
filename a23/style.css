@@ -1,0 +1,69 @@
+animation-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: auto;
+}
+
+.hello {
+    
+  position: absolute;
+  
+
+  
+  
+  font-size: 20px;
+  text-align:;
+  
+  
+}
+
+.block {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  transition: transform 0.5s;
+  z-index: 2;
+}
+
+.red {
+  top: 150px;
+  left: 150px;
+  background: red;
+}
+
+.blue {
+  top: 150px;
+  left: 250px;
+  background: blue;
+}
+
+.green {
+  top: 250px;
+  left: 150px;
+  background: green;
+}
+
+.yellow {
+  top: 250px;
+  left: 250px;
+  background: yellow;
+}
+
+.animation-container:hover .red {
+  transform: translate(-150px, -150px);
+}
+
+.animation-container:hover .blue {
+  transform: translate(150px, -150px);
+}
+
+.animation-container:hover .green {
+  transform: translate(-150px, 150px);
+}
+
+.animation-container:hover .yellow {
+  transform: translate(150px, 150px);
+}
+
+  

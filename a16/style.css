@@ -1,0 +1,23 @@
+*{
+    padding: 0; margin: 0;
+}
+.main{
+    width: 100vw;
+    /* e nxon komplet faqe ose body */
+    height: 100vh;
+    /* e nxen komplet height e faqes */
+    background-color: aqua;
+    display: flex;
+    /* display: flex; i caktohet prinderit per mi  i bo 
+    elemente brenda ti */
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.box1, .box2{
+    background-color: blueviolet;
+    height: 50%;
+    width: 40%;
+    /* display: inline block; */
+    align-self: flex-start;
+}

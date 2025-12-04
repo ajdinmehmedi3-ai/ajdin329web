@@ -1,0 +1,9 @@
+.main{
+    background-color: red;
+}
+ul, li{
+        /* display: inline-block; */
+
+    display: flex
+    list-style: none;
+}

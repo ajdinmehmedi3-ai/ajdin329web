@@ -1,0 +1,117 @@
+header{
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+.menu{
+    justify-content: space-around;
+}
+.box {
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+}
+.content {
+    display:flex;
+}
+.blue{
+    background:blue;
+}
+.cube-container {
+    perspective: 1000px;
+    display: inline-block;
+    margin: 20px;
+}
+.cube {
+    position: relative;
+    width: 100px;
+    height: 100px;
+    transform-style: preserve-3d;
+    transform: rotateX(-15deg) rotateY(15deg);
+}
+.face {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 1px solid #000;
+    box-sizing: border-box;
+}
+.front { background: #ffcccc; transform: translateZ(50px); }
+.back { background: #ccffcc; transform: translateZ(-50px) rotateY(180deg); }
+.right { background: #ccccff; transform: rotateY(90deg) translateZ(50px); }
+.left { background: #ffffcc; transform: rotateY(-90deg) translateZ(50px); }
+.top { background: #ffccff; transform: rotateX(90deg) translateZ(50px); }
+.animation-container {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: auto;
+}
+
+.hello {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 24px;
+  opacity: 0;
+  transition: opacity 0.5s;
+  z-index: 1;
+}
+
+.block {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  transition: transform 0.5s;
+  z-index: 2;
+}
+
+.red {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: red;
+}
+
+.blue {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: blue;
+}
+
+.green {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: green;
+}
+
+.yellow {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: yellow;
+}
+
+.animation-container:hover .red {
+  transform: translate(-50%, -150%);
+}
+
+.animation-container:hover .blue {
+  transform: translate(-50%, 50%);
+}
+
+.animation-container:hover .green {
+  transform: translate(-150%, -50%);
+}
+
+.animation-container:hover .yellow {
+  transform: translate(50%, -50%);
+}
+
+.animation-container:hover .hello {
+  opacity: 1;
+}

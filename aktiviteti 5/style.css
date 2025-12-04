@@ -1,0 +1,23 @@
+h1{
+ font-family: "Roboto", sans-serif;
+ font-weight: 500;
+ color: #0000ff;
+ background-color: rgb(204,204,255);
+ letter-spacing: 8px;
+ word-spacing: 100px;
+ text-decoration: underline;
+ text-decoration: overline;
+ text-decoration: line-through;
+ text-decoration: overline underline;
+ text-decoration: line-through overline underline;
+}
+p{
+    font-family: "Roboto", sans-serif;
+    text-indent: 30px;
+    line-height: 60px;
+    text-align: center;
+    text-align: right;
+    text-transform: uppercase;
+    /* text-align: justify; */
+
+}

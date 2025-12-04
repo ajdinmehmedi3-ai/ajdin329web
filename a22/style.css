@@ -1,0 +1,24 @@
+.button{
+    width: 200px;
+    height: 50px;
+    background-color: aqua;
+    color: #333333;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0px solid aqua;
+}
+.button p{
+    font-family: poppins,sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+.button:hover{
+    background-color: transparent;
+border: 1px solid aqua;
+transition: 0,3s ease;
+}
+/* ease out qe kryhet ma kadale */
+/* ease in i bjen ja nis kadale e kryhet shpejt */
+/* ease in out ja nis kadale e shkan ma shpejt e perfundon kadale */
