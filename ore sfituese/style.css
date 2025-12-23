@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1.3fr 1.3fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    gap: 10px;
+    width: 350px;
+    height: 370px;
+}
+
+.block {
+    border-radius: 6px;
+}
+
+.header {
+    grid-column: 1 / 4;
+    background: red;
+}
+
+.left {
+    grid-row: 2 / 4;
+    background: blue;
+}
+
+.right-top {
+    grid-column: 2 / 4;
+    background: green;
+}
+
+.right-bottom-left {
+    background: purple;
+}
+
+.right-bottom-right {
+    background: purple;
+}
+
